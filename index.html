@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Anish | Mechanical Engineering PhD | Cold Spray & Materials</title>
+  <meta name="description" content="Portfolio of Anish — Mechanical Engineering PhD. Cold spray additive manufacturing, MMC coatings, residual stress, EBSD/TEM/XRD." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/favicon.png" />
+</head>
+
+<body>
+  <!-- Top Nav -->
+  <header class="nav">
+    <a class="brand" href="#top">Anish</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
+      <a href="#publications">Publications</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="nav__toggle" aria-label="Toggle navigation" onclick="toggleNav()">☰</button>
+  </header>
+
+  <!-- Mobile Nav -->
+  <div id="mobileNav" class="mobile-nav">
+    <a href="#about" onclick="toggleNav()">About</a>
+    <a href="#research" onclick="toggleNav()">Research</a>
+    <a href="#projects" onclick="toggleNav()">Projects</a>
+    <a href="#publications" onclick="toggleNav()">Publications</a>
+    <a href="#teaching" onclick="toggleNav()">Teaching</a>
+    <a href="#skills" onclick="toggleNav()">Skills</a>
+    <a href="#contact" onclick="toggleNav()">Contact</a>
+  </div>
+
+  <!-- Hero -->
+  <main id="top" class="container">
+    <section class="hero">
+      <div class="hero__left">
+        <p class="pill">Mechanical Engineering PhD • Materials & Manufacturing</p>
+        <h1>Cold Spray Additive Manufacturing, MMC Coatings, and Advanced Characterization</h1>
+        <p class="lead">
+          I work on cold-spray metal-matrix composites (MMCs), post-processing, and performance
+          (wear/corrosion/residual stress). I combine experimental process optimization with
+          microstructure–property relationships using EBSD, TEM, SEM/EDS, XRD, and nanoindentation.
+        </p>
+
+        <div class="cta">
+          <a class="btn btn--primary" href="#projects">View Projects</a>
+          <a class="btn btn--ghost" href="assets/Anish_CV.pdf" target="_blank" rel="noreferrer">Download CV</a>
+        </div>
+
+        <div class="quick">
+          <a href="https://scholar.google.com" target="_blank" rel="noreferrer">Google Scholar</a>
+          <span>•</span>
+          <a href="https://www.linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
+          <span>•</span>
+          <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </div>
+
+      <div class="hero__right">
+        <div class="card profile">
+          <div class="avatar">
+            <!-- Put your headshot at assets/headshot.jpg -->
+            <img src="assets/headshot.jpg" alt="Anish headshot" onerror="this.style.display='none'; this.parentElement.classList.add('avatar--placeholder');" />
+            <div class="avatar__placeholder">Add headshot<br><small>assets/headshot.jpg</small></div>
+          </div>
+          <div class="profile__meta">
+            <h3>Anish</h3>
+            <p>PhD Student • Clemson University</p>
+            <p class="muted">Cold Spray • MMCs • Residual Stress • Corrosion/Wear</p>
+          </div>
+          <div class="profile__links">
+            <a class="btn btn--small" href="#contact">Contact</a>
+            <a class="btn btn--small btn--ghost" href="mailto:your.email@clemson.edu">Email</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="section__head">
+        <h2>About</h2>
+        <p class="muted">Short bio + what you’re looking for.</p>
+      </div>
+      <div class="grid two">
+        <div class="card">
+          <h3>Bio</h3>
+          <p>
+            I’m a Mechanical Engineering PhD student focusing on solid-state deposition (cold spray) for
+            repair and additive manufacturing. My work investigates how powder and nozzle parameters,
+            substrate preparation, and post-processing (annealing/HIP/rolling/FSP/LSP, etc.) influence
+            porosity, interfaces, residual stress, and performance in aggressive environments.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Currently</h3>
+          <ul class="list">
+            <li>MMC coatings (e.g., Ni–Al₂O₃) process–structure–property optimization</li>
+            <li>Residual stress measurement & interpretation (XRD, indentation-based approaches)</li>
+            <li>Corrosion & wear testing and microstructure-driven mechanisms</li>
+            <li>Advanced characterization: EBSD/TEM/SEM-EDS/XRD</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research Focus -->
+    <section id="research" class="section">
+      <div class="section__head">
+        <h2>Research Focus</h2>
+        <p class="muted">Your main themes (keep this tight).</p>
+      </div>
+
+      <div class="grid three">
+        <div class="card">
+          <h3>Cold Spray AM & Repair</h3>
+          <p>Solid-state build/repair with minimal HAZ, low distortion, and strong particle bonding.</p>
+          <div class="tags">
+            <span class="tag">CSAM</span><span class="tag">Repair</span><span class="tag">Build strategy</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>MMCs & Interfaces</h3>
+          <p>Reinforcement distribution, particle/matrix bonding, porosity pathways, and performance.</p>
+          <div class="tags">
+            <span class="tag">MMC</span><span class="tag">Ni–Al₂O₃</span><span class="tag">Interface</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Characterization & Residual Stress</h3>
+          <p>EBSD/TEM/XRD and indentation-based methods to link microstructure to mechanical response.</p>
+          <div class="tags">
+            <span class="tag">EBSD</span><span class="tag">TEM</span><span class="tag">XRD</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="section__head">
+        <h2>Selected Projects</h2>
+        <p class="muted">Add 3–6 strong items with outcomes + methods + links.</p>
+      </div>
+
+      <div class="grid two">
+        <article class="card project">
+          <div class="project__top">
+            <h3>Ni–Al₂O₃ MMC Cold Spray Coatings</h3>
+            <p class="muted">Process window → porosity, hardness, bonding, corrosion/wear</p>
+          </div>
+          <ul class="list">
+            <li>Designed experiments varying gas T/P, feed rate, traverse speed, standoff, step</li>
+            <li>Quantified porosity + interface quality (SEM/EDS), local response (nanoindentation)</li>
+            <li>Correlated EBSD metrics (KAM/GND/twins) to mechanical performance</li>
+          </ul>
+          <div class="project__links">
+            <a class="link" href="#" target="_blank" rel="noreferrer">Project page</a>
+            <a class="link" href="#" target="_blank" rel="noreferrer">Figures</a>
+          </div>
+        </article>
+
+        <article class="card project">
+          <div class="project__top">
+            <h3>Post-Processing of Cold Spray Deposits</h3>
+            <p class="muted">Annealing/HIP/Rolling/FSP/LSP → densification and properties</p>
+          </div>
+          <ul class="list">
+            <li>Compared microstructural evolution and defect healing mechanisms</li>
+            <li>Mapped property tradeoffs: hardness vs ductility vs corrosion response</li>
+            <li>Generated publishable figure sets and review-style synthesis</li>
+          </ul>
+          <div class="project__links">
+            <a class="link" href="#" target="_blank" rel="noreferrer">Manuscript</a>
+            <a class="link" href="#" target="_blank" rel="noreferrer">Slides</a>
+          </div>
+        </article>
+
+        <article class="card project">
+          <div class="project__top">
+            <h3>Residual Stress by Nanoindentation</h3>
+            <p class="muted">Berkovich indentation + analysis workflow</p>
+          </div>
+          <ul class="list">
+            <li>Built an analysis pipeline for modulus/hardness and stress-sensitive metrics</li>
+            <li>Validated trends vs XRD and microstructure differences</li>
+            <li>Documented protocol and best practices for repeatability</li>
+          </ul>
+          <div class="project__links">
+            <a class="link" href="#" target="_blank" rel="noreferrer">Protocol</a>
+            <a class="link" href="#" target="_blank" rel="noreferrer">Code</a>
+          </div>
+        </article>
+
+        <article class="card project">
+          <div class="project__top">
+            <h3>Lab Tooling & Automation</h3>
+            <p class="muted">Scripts, templates, and SOP-style documentation</p>
+          </div>
+          <ul class="list">
+            <li>G-code / path planning utilities for controlled deposition strategies</li>
+            <li>Data processing templates for EBSD/XRD/nanoindentation reporting</li>
+            <li>Clear lab-ready documentation for reproducible workflows</li>
+          </ul>
+          <div class="project__links">
+            <a class="link" href="#" target="_blank" rel="noreferrer">GitHub</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Publications -->
+    <section id="publications" class="section">
+      <div class="section__head">
+        <h2>Publications</h2>
+        <p class="muted">Add your papers; include DOI links if available.</p>
+      </div>
+
+      <div class="card">
+        <ol class="pubs">
+          <li>
+            <span class="pub__title">[Your paper title here]</span>
+            <span class="pub__meta">Journal, Year. </span>
+            <a class="link" href="#" target="_blank" rel="noreferrer">DOI/Link</a>
+          </li>
+          <li>
+            <span class="pub__title">[Your paper title here]</span>
+            <span class="pub__meta">Conference, Year. </span>
+            <a class="link" href="#" target="_blank" rel="noreferrer">PDF</a>
+          </li>
+        </ol>
+        <p class="muted small">Tip: you can also embed an auto-updated list via Google Scholar later.</p>
+      </div>
+    </section>
+
+    <!-- Teaching -->
+    <section id="teaching" class="section">
+      <div class="section__head">
+        <h2>Teaching & Service</h2>
+        <p class="muted">Highlight TA/GLA roles + mentoring.</p>
+      </div>
+
+      <div class="grid two">
+        <div class="card">
+          <h3>Teaching</h3>
+          <ul class="list">
+            <li>Graduate/Undergraduate lab instruction and deliverable design</li>
+            <li>Mentoring on experimental methods and data analysis</li>
+            <li>Lab safety, SOPs, and training coordination</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Service</h3>
+          <ul class="list">
+            <li>Lab management support: scheduling, tooling, documentation</li>
+            <li>Collaboration across labs (materials, chemistry, microscopy)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="section__head">
+        <h2>Skills</h2>
+        <p class="muted">Keep it scannable; recruiters love this section.</p>
+      </div>
+
+      <div class="grid three">
+        <div class="card">
+          <h3>Processing</h3>
+          <div class="tags">
+            <span class="tag">Cold Spray</span>
+            <span class="tag">Powder Design</span>
+            <span class="tag">Post-processing</span>
+            <span class="tag">Heat treatment</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Characterization</h3>
+          <div class="tags">
+            <span class="tag">SEM/EDS</span>
+            <span class="tag">EBSD</span>
+            <span class="tag">TEM</span>
+            <span class="tag">XRD</span>
+            <span class="tag">Nanoindentation</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Tools</h3>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">MATLAB</span>
+            <span class="tag">Origin/Excel</span>
+            <span class="tag">LaTeX</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="section__head">
+        <h2>Contact</h2>
+        <p class="muted">Fastest ways to reach you.</p>
+      </div>
+
+      <div class="grid two">
+        <div class="card">
+          <h3>Email</h3>
+          <p><a class="link" href="mailto:your.email@clemson.edu">your.email@clemson.edu</a></p>
+          <h3 style="margin-top:16px;">Location</h3>
+          <p>Clemson, SC, USA</p>
+        </div>
+
+        <div class="card">
+          <h3>Links</h3>
+          <ul class="list">
+            <li><a class="link" href="https://www.linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a></li>
+            <li><a class="link" href="https://scholar.google.com" target="_blank" rel="noreferrer">Google Scholar</a></li>
+            <li><a class="link" href="https://github.com" target="_blank" rel="noreferrer">GitHub</a></li>
+          </ul>
+          <p class="muted small">Replace these placeholders with your real links.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p class="muted">© <span id="year"></span> Anish • Built with HTML/CSS</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
